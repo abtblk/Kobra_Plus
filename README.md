@@ -13,6 +13,9 @@ The firmware here was designed to work with Anycubic's original Tri-Gorilla_ProA
 
 # Update Procedure
 
+> [!WARNING]
+> If your microSD card is bigger than 8GB you may need to re-partition it to 8GB or less. This is only important for updating the screen.
+
 1. Power off the Kobra PLUS
 2. Remove any USB cable attached to the printer
 3. Download the "firmware.bin" file from the releases
